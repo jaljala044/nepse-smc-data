@@ -1,0 +1,353 @@
+{
+  "source_raw_sha256": "8ce294643680974b1d2db439570c21438358c51f310d2e1e2a7029fbbe3a76d1",
+  "source_record_count": 941,
+  "triage_symbols": 26,
+  "disposition_counts": {
+    "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE": 22,
+    "UNRESOLVED_NOT_IN_ALL_SECURITY_LIST": 4
+  },
+  "results": [
+    {
+      "symbol": "CMF1",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "CMF1"
+      ],
+      "matched_symbol": "CMF1",
+      "official_security_id": 2780,
+      "official_security_name": "Citizens Mutual Fund -1",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "CMF2",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "CMF2"
+      ],
+      "matched_symbol": "CMF2",
+      "official_security_id": 2862,
+      "official_security_name": "CITIZENS MUTUAL FUND 2",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "GBD80~2F81",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "GBD80~2F81",
+        "GBD80",
+        "GBD81",
+        "GBD80/81"
+      ],
+      "matched_symbol": "GBD80/81",
+      "official_security_id": 2840,
+      "official_security_name": "10.25% GLOBAL IME BANK LTD. DEBENTURE 2080/81",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "HBLD83",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "HBLD83"
+      ],
+      "matched_symbol": "HBLD83",
+      "official_security_id": 2873,
+      "official_security_name": "10% Himalayan Bank Debenture 2083",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "JALPA",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "JALPA"
+      ],
+      "matched_symbol": "JALPA",
+      "official_security_id": 8038,
+      "official_security_name": "Jalpa Samudayik Laghubitta Bittiya Sanstha Limited",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "KLBSL",
+      "disposition": "UNRESOLVED_NOT_IN_ALL_SECURITY_LIST",
+      "candidate_symbols_checked": [
+        "KLBSL"
+      ],
+      "official_security_id": "",
+      "official_security_name": "",
+      "official_active_status": "",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Absent from 941-record official all-security list; likely pre-digital-record merger predecessor or non-security instrument code. Remains HOLD/UNKNOWN."
+    },
+    {
+      "symbol": "KLBSLP",
+      "disposition": "UNRESOLVED_NOT_IN_ALL_SECURITY_LIST",
+      "candidate_symbols_checked": [
+        "KLBSLP"
+      ],
+      "official_security_id": "",
+      "official_security_name": "",
+      "official_active_status": "",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Absent from 941-record official all-security list; likely pre-digital-record merger predecessor or non-security instrument code. Remains HOLD/UNKNOWN."
+    },
+    {
+      "symbol": "LEMF",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "LEMF"
+      ],
+      "matched_symbol": "LEMF",
+      "official_security_id": 2765,
+      "official_security_name": "Laxmi Equity Fund",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "MKLB",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "MKLB"
+      ],
+      "matched_symbol": "MKLB",
+      "official_security_id": 4955,
+      "official_security_name": "Manakamana Smart Laghubitta Bittiya Sanstha Limited",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "MMFDB",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "MMFDB"
+      ],
+      "matched_symbol": "MMFDB",
+      "official_security_id": 682,
+      "official_security_name": "Mirmire Laghubitta Bittya Sanstha Limited",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "NIBD2082",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "NIBD2082"
+      ],
+      "matched_symbol": "NIBD2082",
+      "official_security_id": 2851,
+      "official_security_name": "10.5 % NEPAL INVESTMENT DEBENTURE 2082",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "NICAD8182",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "NICAD8182"
+      ],
+      "matched_symbol": "NICAD8182",
+      "official_security_id": 2895,
+      "official_security_name": "9% NIC Asia Debenture 2081/82",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "NICAD8283",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "NICAD8283"
+      ],
+      "matched_symbol": "NICAD8283",
+      "official_security_id": 2869,
+      "official_security_name": "11% NIC Asia Debenture 082/83",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "NICD83~2F84",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "NICD83~2F84",
+        "NICD83",
+        "NICD84",
+        "NICD83/84"
+      ],
+      "matched_symbol": "NICD83/84",
+      "official_security_id": 2868,
+      "official_security_name": "10.25% NIC Asia Debenture 2083/84",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "NICGF",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "NICGF"
+      ],
+      "matched_symbol": "NICGF",
+      "official_security_id": 2779,
+      "official_security_name": "NIC Asia Growth Fund",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "NLBBL",
+      "disposition": "UNRESOLVED_NOT_IN_ALL_SECURITY_LIST",
+      "candidate_symbols_checked": [
+        "NLBBL"
+      ],
+      "official_security_id": "",
+      "official_security_name": "",
+      "official_active_status": "",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Absent from 941-record official all-security list; likely pre-digital-record merger predecessor or non-security instrument code. Remains HOLD/UNKNOWN."
+    },
+    {
+      "symbol": "NMB50",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "NMB50"
+      ],
+      "matched_symbol": "NMB50",
+      "official_security_id": 2867,
+      "official_security_name": "NMB 50",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SABSL",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SABSL"
+      ],
+      "matched_symbol": "SABSL",
+      "official_security_id": 2843,
+      "official_security_name": "Sabaiko Laghubitta Bittiya Sanstha Limited",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SAEF",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SAEF"
+      ],
+      "matched_symbol": "SAEF",
+      "official_security_id": 2773,
+      "official_security_name": "Sanima Equity Fund",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SAMAJ",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SAMAJ"
+      ],
+      "matched_symbol": "SAMAJ",
+      "official_security_id": 4965,
+      "official_security_name": "Samaj Laghubittya Bittiya Sanstha Limited",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SBLD2082",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SBLD2082"
+      ],
+      "matched_symbol": "SBLD2082",
+      "official_security_id": 2872,
+      "official_security_name": "10.50% SBL Debenture 2082",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SBLD83",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SBLD83"
+      ],
+      "matched_symbol": "SBLD83",
+      "official_security_id": 2864,
+      "official_security_name": "10.25% SBL Debenture 2083",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SDLBSL",
+      "disposition": "UNRESOLVED_NOT_IN_ALL_SECURITY_LIST",
+      "candidate_symbols_checked": [
+        "SDLBSL"
+      ],
+      "official_security_id": "",
+      "official_security_name": "",
+      "official_active_status": "",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Absent from 941-record official all-security list; likely pre-digital-record merger predecessor or non-security instrument code. Remains HOLD/UNKNOWN."
+    },
+    {
+      "symbol": "SFCL",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SFCL"
+      ],
+      "matched_symbol": "SFCL",
+      "official_security_id": 256,
+      "official_security_name": "Samriddhi Finance Company Limited",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SFCLP",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SFCLP"
+      ],
+      "matched_symbol": "SFCLP",
+      "official_security_id": 298,
+      "official_security_name": "Samriddhi Finance Company Limited Promoter Share",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    },
+    {
+      "symbol": "SRD80",
+      "disposition": "OFFICIAL_ALL_SECURITY_LIST_MATCH_CANDIDATE",
+      "candidate_symbols_checked": [
+        "SRD80"
+      ],
+      "matched_symbol": "SRD80",
+      "official_security_id": 2834,
+      "official_security_name": "10% Sunrise Debenture 2080",
+      "official_active_status": "D",
+      "prior_triage_class": "NO_CURRENT_SNAPSHOT_HISTORICAL_IDENTITY_UNRESOLVED",
+      "evidence_note": "Exact symbol match in official all-security list (nonDelisted=false). Delisted/inactive status expected. Candidate link only: no effective dates, predecessor IDs, or historical validity established."
+    }
+  ],
+  "promotion_allowed": false,
+  "policy": "official ID match is a candidate identity link only; no historical validity, promotion, dedup or hold release"
+}

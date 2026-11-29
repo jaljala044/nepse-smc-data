@@ -1,0 +1,28 @@
+{
+  "source_id": "NEPSE_OFFICIAL_ALL_SECURITY_LIST",
+  "endpoint_path": "/api/nots/security",
+  "query": "nonDelisted=false",
+  "source_url": "https://nepalstock.com.np/api/nots/security?nonDelisted=false",
+  "retrieved_at_utc": "2026-11-29T03:04:36.670662Z",
+  "request_url": "https://nepalstock.com.np/api/nots/security?nonDelisted=false",
+  "http_status": 200,
+  "response_headers": {
+    "date": "Sun, 29 Nov 2026 03:04:36 GMT",
+    "content-type": "application/json",
+    "server": "nepse-website"
+  },
+  "response_bytes": 143895,
+  "response_sha256": "8ce294643680974b1d2db439570c21438358c51f310d2e1e2a7029fbbe3a76d1",
+  "origin_verified": true,
+  "record_count": 941,
+  "active_status_counts": {
+    "A": 546,
+    "D": 365,
+    "S": 27,
+    "I": 3
+  },
+  "request_error": null,
+  "raw_file": "nepse_official_all_security_list_2026-11-29.raw.json",
+  "promotion_allowed": false,
+  "policy": "raw primary-source capture only; identity mappings require dated lifecycle evidence before use"
+}

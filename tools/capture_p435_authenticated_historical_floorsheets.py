@@ -99,9 +99,9 @@ def capture(output_dir,requester=request,parser=token_parser,retrieved_at=None,i
    (out/"capture_report.json").write_text(json.dumps(result,indent=2)+"\n");return result
   idmap={str(x.get("symbol","")).upper():x.get("id") for x in securities if isinstance(x,dict) and x.get("symbol") and isinstance(x.get("id"),int)}
   payload_id=compute_floor_payload_id(dummy_id,salts,server_day)
-  utc_day=datetime.now(ZoneInfo("UTC")).day
-  payload_options=[(server_day,payload_id)]
-  if utc_day!=server_day:payload_options.append((utc_day,compute_floor_payload_id(dummy_id,salts,utc_day)))
+  try:utc_day=datetime.fromisoformat(stamp.replace("Z","+00:00")).astimezone(ZoneInfo("UTC")).day
+  except Exception:utc_day=datetime.now(ZoneInfo("UTC")).day
+  payload_options=[(server_day,payload_id),(utc_day,compute_floor_payload_id(dummy_id,salts,utc_day))]
   control_results=[]
   if include_controls:
    current_date=str(market.get("asOf",""))[:10]

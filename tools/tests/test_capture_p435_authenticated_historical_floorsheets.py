@@ -1,5 +1,6 @@
 import base64
 import hashlib
+import importlib.util
 import json
 import tempfile
 import unittest
@@ -21,6 +22,7 @@ class P435AuthenticatedFloorsheetTests(unittest.TestCase):
         self.assertEqual(compute_floor_payload_id(5,[10,20,30,40,50],26),
                          (312+5+52)+40*26-30)
 
+    @unittest.skipUnless(importlib.util.find_spec("pywasm"),"pywasm not installed")
     def test_wasm_token_parser_removes_inserted_characters(self):
         salts=[1,2,3,4,5]
         fake={"salt1":salts[0],"salt2":salts[1],"salt3":salts[2],"salt4":salts[3],"salt5":salts[4],

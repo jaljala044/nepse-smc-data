@@ -7,12 +7,18 @@ from datetime import date, timedelta
 from pathlib import Path
 from scanner_inputs.prepare_scanner_inputs import aggregate_daily, validate_daily
 
-sys.path.insert(0, str(Path("scanner-backend/backend").resolve()))
-from app.scanner import quality_errors
-from app.structure_timeframes import evaluate_timeframes
-from app.scanner_eligibility import assess
-from app.idpat_v3 import evaluate_idpat_v3
+BACKEND = Path("scanner-backend/backend").resolve()
+_BACKEND_PRESENT = (BACKEND / "app" / "scanner.py").is_file()
+if _BACKEND_PRESENT:
+    sys.path.insert(0, str(BACKEND))
+    from app.scanner import quality_errors
+    from app.structure_timeframes import evaluate_timeframes
+    from app.scanner_eligibility import assess
+    from app.idpat_v3 import evaluate_idpat_v3
+else:
+    quality_errors = evaluate_timeframes = assess = evaluate_idpat_v3 = None
 
+@unittest.skipUnless(_BACKEND_PRESENT, "scanner-backend checkout not present")
 class CrossRepositoryTests(unittest.TestCase):
     def bars(self):
         return [dict(symbol="TEST", date=(date(2026,1,4)+timedelta(days=i)).isoformat(),

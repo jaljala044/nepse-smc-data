@@ -7,6 +7,8 @@ FINDINGS = ROOT / "reference" / "NEPSE_GLOBAL_DUPLICATE_AUDIT_FINDINGS.csv"
 SUMMARY = ROOT / "reference" / "NEPSE_GLOBAL_DUPLICATE_AUDIT_SCAN_SUMMARY.csv"
 
 
+@unittest.skipUnless(FINDINGS.is_file() and SUMMARY.is_file(),
+                     "global duplicate audit reference CSVs not present")
 class GlobalDuplicateAuditScanTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

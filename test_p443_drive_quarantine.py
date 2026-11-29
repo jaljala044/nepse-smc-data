@@ -1,9 +1,17 @@
+import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch, MagicMock
 from scanner_inputs import retrieve_drive_quarantine as d
 
+try:
+    import google.auth  # noqa: F401
+    _HAS_GOOGLE_AUTH = True
+except ImportError:
+    _HAS_GOOGLE_AUTH = False
+
+@unittest.skipUnless(_HAS_GOOGLE_AUTH, "google-auth not installed")
 class DriveRetrievalTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

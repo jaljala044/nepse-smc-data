@@ -1,0 +1,14 @@
+{
+  "source_url": "https://chukul.com/floorsheet",
+  "session_date": "2026-12-31",
+  "collected_at_utc": "2026-12-31T17:54:26.051827+00:00",
+  "page_count": 88,
+  "contract_count": 43666,
+  "unique_contract_count": 43666,
+  "sha256_csv_utf8": "8ee7be4ef1d9c31ccbb4acd15f61432ea00e3517341e027411d94e30b4e71e8f",
+  "completeness": "pagination_terminal_state_observed",
+  "limitations": [
+    "Completeness is based on the source site's pagination controls, not an exchange-signed record count.",
+    "Source publication and retrieval timestamps are not interchangeable."
+  ]
+}
